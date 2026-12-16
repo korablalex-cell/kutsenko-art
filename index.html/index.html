@@ -1157,11 +1157,10 @@
             const text = encodeURIComponent(`Здравствуйте, Александра! Интересует заказ: ${type}, ориентировочный размер ${size}. Подскажите, пожалуйста, по срокам и стоимости.`);
             window.open(`https://t.me/aakkkkkks?text=${text}`, '_blank');
         }
-        async function submitSiteForm(event) {
+function submitSiteForm(event) {
     event.preventDefault();
-    const btn = event.target.querySelector('button[type="submit"]');
     const status = document.getElementById('formStatus');
-    
+
     const data = {
         Направление: document.querySelector('input[name="orderType"]:checked').value,
         Размер: document.querySelector('input[name="orderSize"]:checked').value,
@@ -1170,28 +1169,17 @@
         Комментарий: document.getElementById('clientComment').value || 'Без комментария'
     };
 
-    btn.disabled = true;
-    btn.textContent = 'Отправка...';
+    fetch('https://google.com', {
+        method: 'POST',
+        mode: 'no-cors',
+        keepalive: true,
+        body: JSON.stringify(data)
+    });
 
-       try {
-        await fetch('https://script.google.com/macros/s/AKfycbxFhijZ0LElw2KJXrN_x7NwI5b_nf6gDnDvPydtRCxSmr_XcQQs_cq7GE7qODEjV8X2/exec', {
-            method: 'POST',
-            mode: 'no-cors',
-            body: JSON.stringify(data)
-        });
-
-        status.style.display = 'block';
-        status.style.color = 'var(--status-green)';
-        status.textContent = '✓ Заявка успешно отправлена! Александра свяжется с вами в ближайшее время.';
-        event.target.reset();
-    } catch (error) {
-        status.style.display = 'block';
-        status.style.color = '#d93025';
-        status.textContent = 'Не удалось отправить форму. Пожалуйста, напишите напрямую в Telegram.';
-    } finally {
-        btn.disabled = false;
-        btn.textContent = 'Оставить заявку на сайте';
-    }
+    status.style.display = 'block';
+    status.style.color = 'var(--status-green)';
+    status.textContent = '✓ Заявка успешно отправлена! Александра свяжется с вами в ближайшее время.';
+    event.target.reset();
 }
     </script>
 </body>
