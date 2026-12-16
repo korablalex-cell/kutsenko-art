@@ -1172,7 +1172,6 @@ function submitSiteForm(event) {
     fetch('https://script.google.com/macros/s/AKfycbxFhijZ0LElw2KJXrN_x7NwI5b_nf6gDnDvPydtRCxSmr_XcQQs_cq7GE7qODEjV8X2/exec', {
         method: 'POST',
         mode: 'no-cors',
-        keepalive: true,
         body: JSON.stringify(data)
     });
 
