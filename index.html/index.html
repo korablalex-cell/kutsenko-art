@@ -1204,13 +1204,16 @@
             document.getElementById('stageImage').src = imgSrc;
             document.getElementById('stageCaption').textContent = captionText;
         }
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxFhijZ0LElw2KJXrN_x7NwI5b_nf6gDnDvPydtRCxSmr_XcQQs_cq7GE7qODEjV8X2/exec';
 
-        function sendToTelegram() {
-            const type = document.querySelector('input[name="orderType"]:checked').value;
-            const size = document.querySelector('input[name="orderSize"]:checked').value;
-            const text = encodeURIComponent(`Здравствуйте, Александра! Интересует заказ: ${type}, ориентировочный размер ${size}. Подскажите, пожалуйста, по срокам и стоимости.`);
-            window.open(`https://t.me/aakkkkkks?text=${text}`, '_blank');
-        }
+function logToSheet(data) {
+    fetch(SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: JSON.stringify(data)
+    });
+}
+
 function submitSiteForm(event) {
     event.preventDefault();
     const status = document.getElementById('formStatus');
@@ -1219,26 +1222,51 @@ function submitSiteForm(event) {
         Направление: document.querySelector('input[name="orderType"]:checked').value,
         Размер: document.querySelector('input[name="orderSize"]:checked').value,
         Имя: document.getElementById('clientName').value,
-        Контакт: document.getElementById('clientContact').value,
+        Контакт: document.getElementById('clientContact').value + ' (Заявка с сайта)',
         Комментарий: document.getElementById('clientComment').value || 'Без комментария'
     };
 
-    fetch('https://script.google.com/macros/s/AKfycbxFhijZ0LElw2KJXrN_x7NwI5b_nf6gDnDvPydtRCxSmr_XcQQs_cq7GE7qODEjV8X2/exec', {
-        method: 'POST',
-        mode: 'no-cors',
-        body: JSON.stringify(data)
-    });
+    logToSheet(data);
 
     status.style.display = 'block';
     status.style.color = 'var(--status-green)';
     status.textContent = '✓ Заявка успешно отправлена! Александра свяжется с вами в ближайшее время.';
     event.target.reset();
 }
+
+function sendToTelegram() {
+    const type = document.querySelector('input[name="orderType"]:checked').value;
+    const size = document.querySelector('input[name="orderSize"]:checked').value;
+    const name = document.getElementById('clientName')?.value || 'Не указано';
+    const comment = document.getElementById('clientComment')?.value || 'Переход из конфигуратора';
+
+    logToSheet({
+        Направление: type,
+        Размер: size,
+        Имя: name,
+        Контакт: 'Перешёл в Telegram',
+        Комментарий: comment
+    });
+
+    const text = encodeURIComponent(`Здравствуйте, Александра! Интересует заказ: ${type}, ориентировочный размер ${size}. Подскажите, пожалуйста, по срокам и стоимости.`);
+    window.open('https://t.me/aakkkkkks' + text, '_blank');
+}
+
 function sendToVK() {
     const type = document.querySelector('input[name="orderType"]:checked').value;
     const size = document.querySelector('input[name="orderSize"]:checked').value;
-    const text = `Здравствуйте, Александра! Интересует: ${type}, примерный размер ${size}.`;
+    const name = document.getElementById('clientName')?.value || 'Не указано';
+    const comment = document.getElementById('clientComment')?.value || 'Переход из конфигуратора';
 
+    logToSheet({
+        Направление: type,
+        Размер: size,
+        Имя: name,
+        Контакт: 'Перешёл в ВКонтакте',
+        Комментарий: comment
+    });
+
+    const text = `Здравствуйте, Александра! Интересует заказ: ${type}, ориентировочный размер ${size}. Подскажите, пожалуйста, по срокам и стоимости.`;
     if (navigator.clipboard) {
         navigator.clipboard.writeText(text).catch(() => {});
     }
