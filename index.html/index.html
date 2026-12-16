@@ -782,6 +782,49 @@
     .contact-strip { padding: 20px 18px; }
     .form-grid, .order-buttons { grid-template-columns: 1fr; }
 }
+        /* Значки мессенджеров и почты в шапке */
+.header-socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-socials-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.social-icon-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: #FFF;
+    color: var(--text-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.social-icon-btn:hover {
+    border-color: var(--accent-black);
+    background: var(--accent-black);
+    color: #FFF;
+    transform: translateY(-1px);
+}
+
+.social-icon-btn svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+@media (max-width: 768px) {
+    .header-socials-label { display: none; }
+}
     </style>
 </head>
 <body>
@@ -805,7 +848,21 @@
                 <li><a href="#artist">Об авторе</a></li>
                 <li><a href="#pricing">Форматы и цены</a></li>
             </ul>
-            <a href="#order" class="btn btn-sm">Написать в Telegram</a>
+            <div class="header-socials">
+    <span class="header-socials-label">Написать:</span>
+    <!-- Telegram -->
+    <a href="https://t.me/aakkkkkks" target="_blank" class="header-icon-btn" title="Написать в Telegram" aria-label="Telegram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+    </a>
+    <!-- ВКонтакте -->
+    <a href="https://vk.com/aakksolotl" target="_blank" class="header-icon-btn" title="Написать ВКонтакте" aria-label="ВКонтакте">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/></svg>
+    </a>
+    <!-- Почта -->
+    <a href="k0r4blalex@yandex.ru" class="header-icon-btn" title="Написать на почту" aria-label="Почта">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    </a>
+</div>
         </div>
     </header>
 
@@ -1008,12 +1065,12 @@
     <div>
         <h4 style="font-size: 18px; font-weight: 600; margin-bottom: 4px;">Удобнее написать напрямую в мессенджер или на почту?</h4>
         <p style="font-size: 14px; color: var(--text-secondary);">Отвечаю в течение дня, помогу с выбором сюжета и пришлю примеры работ.</p>
-    </div>
     <div class="contact-links">
-        <a href="https://t.me" target="_blank" class="btn btn-sm" style="background: var(--tg-blue); border-color: var(--tg-blue);">Telegram</a>
-        <a href="https://wa.me" target="_blank" class="btn btn-sm btn-outline">WhatsApp</a>
-        <a href="mailto:example@mail.ru" class="btn btn-sm btn-outline">Написать на Email</a>
+        <a href="https://t.me/aakkkkkks" target="_blank" class="btn btn-sm" style="background: var(--tg-blue); border-color: var(--tg-blue);">Telegram</a>
+        <a href="https://vk.com/aakksolotl" target="_blank" class="btn btn-sm" style="background: #0077FF; border-color: #0077FF; color: #FFF;">ВКонтакте</a>
+        <a href="k0r4blalex@yandex.ru" class="btn btn-sm btn-outline">Написать на Email</a>
     </div>
+
 </div>
 
 <!-- ОБНОВЛЕННЫЙ КОНФИГУРАТОР С ФОРМОЙ НА САЙТЕ -->
@@ -1060,6 +1117,7 @@
         <div class="container footer-inner">
             <span>© 2026 Александра Куценко • Мастерская академической живописи. Санкт-Петербург • Доставка по всей России</span>
             <span>Telegram: <a href="https://t.me/aakkkkkks" target="_blank" style="color: var(--text-primary); font-weight: 500;">@aakkkkkks</a></span>
+            <a href="https://vk.com/aakksolotl" target="_blank" style="color: inherit; text-decoration: none;">ВКонтакте</a>
         </div>
     </footer>
 
