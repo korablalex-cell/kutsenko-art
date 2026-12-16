@@ -1234,6 +1234,16 @@ function submitSiteForm(event) {
     status.textContent = '✓ Заявка успешно отправлена! Александра свяжется с вами в ближайшее время.';
     event.target.reset();
 }
+function sendToVK() {
+    const type = document.querySelector('input[name="orderType"]:checked').value;
+    const size = document.querySelector('input[name="orderSize"]:checked').value;
+    const text = `Здравствуйте, Александра! Интересует: ${type}, примерный размер ${size}.`;
+
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).catch(() => {});
+    }
+    window.open('https://vk.com', '_blank');
+}
     </script>
 </body>
 </html>
