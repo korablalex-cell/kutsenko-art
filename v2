@@ -259,3 +259,131 @@
         </div>
       </div>
     </section>
+    <!-- ОБ АВТОРЕ -->
+    <section id="about" class="section section--tinted">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="images/Alexa.jpg" alt="Художник-реставратор" />
+        </div>
+        <div class="about-content">
+          <span class="eyebrow">О мастере</span>
+          <h2>Дипломированный художник-реставратор</h2>
+          <p>Профильное образование по реставрации станковой живописи гарантирует долговечность полотен: правильный грунт, проверенные пигменты и соблюдение технологии предотвращают растрескивание и выцветание красок.</p>
+          <ul class="check-list">
+            <li>Высшая реставрационная школа и академический рисунок</li>
+            <li>Хлопковые холсты и светостойкие краски</li>
+            <li>Фотоотчёт процесса на каждом ключевом этапе</li>
+            <li>Подбор багета и надёжная упаковка для доставки</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФОРМАТЫ И СТОИМОСТЬ -->
+    <section id="prices" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Ориентиры бюджета</span>
+          <h2>Форматы, сроки и стоимость работы</h2>
+          <p>Итоговая цена зависит от размера холста, сложности сюжета и оформления в раму.</p>
+        </div>
+
+        <div class="price-cards">
+          <div class="price-card">
+            <h3>Графика и акварель</h3>
+            <p class="price-meta">Форматы: 20×30, 30×40, 40×50 см • Срок: 3–7 дней</p>
+            <div class="price-val">от 4 500 ₽</div>
+          </div>
+          <div class="price-card">
+            <h3>Живопись маслом по фото</h3>
+            <p class="price-meta">Форматы: 20×30, 30×30, 30×40 см • Срок: 7–14 дней</p>
+            <div class="price-val">от 7 000 ₽</div>
+          </div>
+          <div class="price-card">
+            <h3>Многослойная лессировка</h3>
+            <p class="price-meta">Форматы: от 40×50 см • Срок: 3–6 недель</p>
+            <div class="price-val">от 18 000 ₽</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ФОРМА ЗАКАЗА И КОНТАКТЫ -->
+    <section id="order" class="section section--tinted">
+      <div class="container order-grid">
+        <div class="order-info">
+          <span class="eyebrow">Начать работу</span>
+          <h2>Обсудить идею и узнать точную цену</h2>
+          <p>Выберите технику, желаемый размер и оставьте контакты — или отправьте готовый расчёт сразу в мессенджер.</p>
+          <div class="messenger-links">
+            <a href="https://t.me" target="_blank" class="btn btn--outline">Написать в Telegram</a>
+            <a href="https://vk.com" target="_blank" class="btn btn--outline">Написать ВКонтакте</a>
+          </div>
+        </div>
+
+        <form class="order-form" id="orderForm">
+          <div class="form-group">
+            <label>1. Выберите технику</label>
+            <select id="orderTechnique" name="technique">
+              <option value="Живопись маслом по фото">Живопись маслом по фото</option>
+              <option value="Акварель или пастель">Акварель или пастель</option>
+              <option value="Многослойная техника / Копия">Многослойная техника / Копия</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>2. Ориентировочный размер</label>
+            <select id="orderSize" name="size">
+              <option value="20×30 см">20×30 см (камерный)</option>
+              <option value="30×40 см" selected>30×40 см (оптимальный)</option>
+              <option value="40×50 см и более">40×50 см и больше</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>3. Ваш телефон или ник в Telegram</label>
+            <input type="text" id="orderContact" placeholder="@username или +7 (999) 000-00-00" required />
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Отправить заявку на расчёт</button>
+          <p class="form-success hidden" id="formSuccess">✓ Заявка принята! Художник свяжется с вами в ближайшее время.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- КАТАЛОГ ПРОИЗВЕДЕНИЙ (В САМОМ НИЗУ) -->
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Примеры и наличие</span>
+          <h2>Галерея выполненных работ</h2>
+          <p>Посмотрите детализацию мазка в разных жанрах или выберите готовую работу из наличия.</p>
+        </div>
+
+        <div class="catalog-filters" id="catalogFilters">
+          <button type="button" class="filter-btn active" data-filter="all">Все работы</button>
+          <button type="button" class="filter-btn" data-filter="pets">Портреты и питомцы</button>
+          <button type="button" class="filter-btn" data-filter="watercolor">Акварель и пастель</button>
+          <button type="button" class="filter-btn" data-filter="copies">Музейные копии</button>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+
+        <!-- Возврат к пункту 4 (Примерочная) -->
+        <div class="fitting-banner">
+          <div>
+            <h3>Хотите увидеть, как картина впишется в вашу комнату?</h3>
+            <p>Загрузите фото и примерьте разные виды багета и 3 варианта интерьера прямо на сайте.</p>
+          </div>
+          <a href="#fitting" class="btn btn--primary">Индивидуальный подбор под ваш интерьер</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Мастерская академической живописи • Санкт-Петербург • Доставка по РФ</p>
+      <a href="#fitting">Примерочная в интерьер ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
