@@ -6,3 +6,256 @@
   <title>Александра Куценко — Мастерская живописи</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__name">АЛЕКСАНДРА КУЦЕНКО</span>
+        <span class="logo__sub">Мастерская живописи и реставрации</span>
+      </a>
+      <nav class="nav">
+        <a href="#styles">Техники</a>
+        <a href="#fitting">Примерка в интерьер</a>
+        <a href="#technology">Технология</a>
+        <a href="#about">Об авторе</a>
+        <a href="#catalog">Галерея</a>
+      </nav>
+      <a href="#order" class="btn btn--outline">Рассчитать заказ</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ПЕРВЫЙ ЭКРАН -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="badge">Санкт-Петербург • Доставка по всей России</div>
+          <h1>Авторская живопись на заказ по вашим фотографиям и идеям</h1>
+          <p class="hero__lead">
+            Дипломированный художник-реставратор. Пишу портреты близких, семейные истории, любимых питомцев и музейные копии в трёх классических техниках с фотоотчётом на каждом этапе.
+          </p>
+          <div class="hero__actions">
+            <a href="#order" class="btn btn--primary">Рассчитать заказ</a>
+            <a href="#fitting" class="btn btn--ghost">Примерить в интерьер</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <img src="images/fin.jpg" alt="Копия голландского натюрморта Vanitas" />
+          </div>
+          <p class="caption">Копия голландского натюрморта «Vanitas» • Холст, масло, многослойная лессировка</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 БЛОКА ТЕХНИК (ЗИГЗАГ) -->
+    <section id="styles" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Индивидуальный подход</span>
+          <h2>Три художественные техники для любого вашего сюжета</h2>
+          <p>Независимо от того, хотите ли вы запечатлеть портрет семьи, любимого пса или пейзаж из путешествия — мы подберём технику, которая точнее всего раскроет характер кадра.</p>
+        </div>
+
+        <!-- Блок 1: Живое масло -->
+        <div class="zigzag">
+          <div class="zigzag__media">
+            <img src="images/pet-sample.jpg" alt="Живопись маслом по фото" onerror="this.src='images/fin.jpg'" />
+          </div>
+          <div class="zigzag__body">
+            <span class="step-num">01 • Холст, масло</span>
+            <h3>Классическая пастозная и корпусная живопись</h3>
+            <p>Живые, фактурные мазки, глубина цвета и теплота натурального льняного холста. Идеально подходит для эмоциональных портретов близких, семейных сцен и выразительных портретов питомцев с передачей блеска глаз и текстуры шерсти.</p>
+            <ul class="check-list">
+              <li>Срок исполнения: от 7 до 14 дней</li>
+              <li>Светостойкие пигменты (Rembrandt, Невская палитра)</li>
+            </ul>
+            <div class="zigzag__actions">
+              <button class="btn btn--outline" data-filter-jump="pets">Портфолио похожих работ</button>
+              <button class="btn btn--primary" data-order-select="Живопись маслом по фото">Заказать в этой технике</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Блок 2: Акварель и графика (реверс) -->
+        <div class="zigzag zigzag--reverse">
+          <div class="zigzag__media">
+            <img src="images/watercolor-sample.jpg" alt="Акварель и пастель в интерьер" onerror="this.src='images/fin.jpg'" />
+          </div>
+          <div class="zigzag__body">
+            <span class="step-num">02 • 100% хлопковая бумага</span>
+            <h3>Воздушная акварель и мягкая пастель</h3>
+            <p>Лёгкие, светоносные переходы, деликатная фактура ручной хлопковой бумаги и ощущение воздуха. Эта техника гармонично вписывается в современные светлые интерьеры, подходит для камерных портретов, архитектуры и природных мотивов.</p>
+            <ul class="check-list">
+              <li>Срок исполнения: 3–7 дней (есть работы в наличии)</li>
+              <li>Рекомендуется оформление под стекло с паспарту</li>
+            </ul>
+            <div class="zigzag__actions">
+              <button class="btn btn--outline" data-filter-jump="watercolor">Портфолио похожих работ</button>
+              <button class="btn btn--primary" data-order-select="Акварель или пастель">Заказать в этой технике</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Блок 3: Многослойная техника старых мастеров -->
+        <div class="zigzag">
+          <div class="zigzag__media">
+            <img src="images/fin.jpg" alt="Многослойная лессировка" />
+          </div>
+          <div class="zigzag__body">
+            <span class="step-num">03 • Технология XVII века</span>
+            <h3>Многослойная лессировка старых мастеров</h3>
+            <p>Музейная техника с имприматурой, подмалевком и прозрачными лессировочными слоями под даммарным лаком. Позволяет создать как точную копию шедевра мирового искусства, так и статусный парадный портрет вашей семьи с глубоким «внутренним свечением» красок.</p>
+            <ul class="check-list">
+              <li>Срок исполнения: от 3 до 6 недель</li>
+              <li>Академическая точность реставрационной школы</li>
+            </ul>
+            <div class="zigzag__actions">
+              <button class="btn btn--outline" data-filter-jump="copies">Портфолио похожих работ</button>
+              <button class="btn btn--primary" data-order-select="Многослойная техника / Копия">Заказать в этой технике</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ИНТЕРАКТИВНАЯ ПРИМЕРОЧНАЯ В БАГЕТЕ И ИНТЕРЬЕРЕ -->
+    <section id="fitting" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Виртуальная студия</span>
+          <h2>Примерьте вашу идею в багете и интерьере</h2>
+          <p>Загрузите свою фотографию (портрет, питомца или пейзаж), подберите раму и посмотрите, как будущая картина будет выглядеть на стене.</p>
+        </div>
+
+        <div class="studio-box">
+          <!-- Панель управления загрузкой и режимом -->
+          <div class="studio-toolbar">
+            <label class="btn btn--outline upload-btn">
+              <input type="file" id="photoUpload" accept="image/*" hidden />
+              📁 Загрузить своё фото
+            </label>
+            <button type="button" class="btn btn--ghost" id="resetPhotoBtn">Вернуть пример картины</button>
+            <div class="mode-switch">
+              <button type="button" class="mode-btn active" data-studio-mode="frame">1. Выбор багета</button>
+              <button type="button" class="mode-btn" data-studio-mode="room">2. В интерьере</button>
+            </div>
+          </div>
+
+          <!-- Рабочая область студии -->
+          <div class="studio-workspace" id="studioWorkspace" data-mode="frame" data-room="scandi">
+            <!-- Левая панель багетов -->
+            <div class="baguette-list" aria-label="Выбор багета">
+              <button type="button" class="baguette-item active" data-frame="gold">
+                <span class="swatch swatch--gold"></span>
+                <span>Античное золото</span>
+              </button>
+              <button type="button" class="baguette-item" data-frame="walnut">
+                <span class="swatch swatch--walnut"></span>
+                <span>Тёмный орех</span>
+              </button>
+              <button type="button" class="baguette-item" data-frame="oak">
+                <span class="swatch swatch--oak"></span>
+                <span>Светлый дуб</span>
+              </button>
+              <button type="button" class="baguette-item" data-frame="black">
+                <span class="swatch swatch--black"></span>
+                <span>Чёрный профиль</span>
+              </button>
+              <button type="button" class="baguette-item" data-frame="none">
+                <span class="swatch swatch--none"></span>
+                <span>Без рамы (галерейная натяжка)</span>
+              </button>
+            </div>
+
+            <!-- Холст / Интерьер по центру -->
+            <div class="studio-stage" id="studioStage">
+              <div class="artwork-wrap frame--gold size--md" id="artworkWrap">
+                <img id="previewImg" src="images/fin.jpg" alt="Предпросмотр вашей картины" />
+              </div>
+              <div class="room-caption" id="roomCaption">Режим просмотра багета вблизи</div>
+            </div>
+
+            <!-- Правая панель (управление интерьерами и размером) -->
+            <div class="studio-controls">
+              <div id="frameModeHint" class="control-card">
+                <h4>Шаг 1: Подберите оформление</h4>
+                <p>Кликайте на образцы багета слева, чтобы увидеть, как рама меняет восприятие сюжета.</p>
+                <button type="button" class="btn btn--primary btn--full" id="goToRoomBtn">Посмотреть в интерьере →</button>
+              </div>
+
+              <div id="roomModeControls" class="control-card hidden">
+                <h4>Выберите интерьер</h4>
+                <div class="room-selector">
+                  <button type="button" class="room-btn active" data-room-select="scandi">1. Светлая гостиная</button>
+                  <button type="button" class="room-btn" data-room-select="cabinet">2. Классический кабинет</button>
+                  <button type="button" class="room-btn" data-room-select="loft">3. Тёплый минимализм</button>
+                </div>
+
+                <h4>Масштаб на стене</h4>
+                <div class="size-selector">
+                  <button type="button" class="size-btn" data-size="sm">20×30</button>
+                  <button type="button" class="size-btn active" data-size="md">30×40</button>
+                  <button type="button" class="size-btn" data-size="lg">50×60</button>
+                </div>
+
+                <div class="studio-cta-group">
+                  <button type="button" class="btn btn--primary btn--full" id="calcFromStudioBtn">Рассчитать стоимость</button>
+                  <button type="button" class="btn btn--ghost btn--full" id="backToFrameBtn">← Вернуться к выбору багета</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ТЕХНОЛОГИЯ СТАРЫХ МАСТЕРОВ -->
+    <section id="technology" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Реставрационная школа</span>
+          <h2>Технология старых мастеров: этапы создания работы</h2>
+          <p>Нажимайте на этапы, чтобы проследить путь создания многослойного натюрморта «Vanitas»</p>
+        </div>
+
+        <div class="stages-grid">
+          <div class="stages-tabs" id="stagesTabs">
+            <button type="button" class="stage-tab active" data-stage="0">
+              <span class="stage-tab__num">Этап 01</span>
+              <strong>Подготовительный рисунок на холсте</strong>
+            </button>
+            <button type="button" class="stage-tab" data-stage="1">
+              <span class="stage-tab__num">Этап 02</span>
+              <strong>Имприматура (тонирование грунтом)</strong>
+            </button>
+            <button type="button" class="stage-tab" data-stage="2">
+              <span class="stage-tab__num">Этап 03</span>
+              <strong>Подмалевок и лепка объемов</strong>
+            </button>
+            <button type="button" class="stage-tab" data-stage="3">
+              <span class="stage-tab__num">Этап 04</span>
+              <strong>Полутона и фактуры материалов</strong>
+            </button>
+            <button type="button" class="stage-tab" data-stage="4">
+              <span class="stage-tab__num">Этап 05</span>
+              <strong>Многослойные лессировки</strong>
+            </button>
+            <button type="button" class="stage-tab" data-stage="5">
+              <span class="stage-tab__num">Этап 06</span>
+              <strong>Финал под защитным лаком</strong>
+            </button>
+          </div>
+
+          <div class="stage-viewer">
+            <div class="stage-viewer__img">
+              <img id="stageImg" src="images/0.jpg" alt="Этап создания живописи" />
+            </div>
+            <div class="stage-viewer__info">
+              <span class="eyebrow" id="stageBadge">Этап 01 • Построение</span>
+              <h3 id="stageTitle">Подготовительный рисунок на холсте</h3>
+              <p id="stageDesc">Выверенный перевод композиции и точная прорисовка перспективы книг, черепа и стеклянного кубка.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
