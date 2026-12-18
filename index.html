@@ -25,7 +25,6 @@
         * { box-sizing: border-box; margin: 0; padding: 0; }
         html {
             scroll-behavior: smooth;
-            overflow-x: hidden;
             width: 100%;
         }
 
@@ -35,7 +34,7 @@
             color: var(--text-primary);
             line-height: 1.5;
             -webkit-font-smoothing: antialiased;
-            overflow-x: hidden;
+            overflow-x: clip;
             width: 100%;
         }
 
@@ -153,6 +152,8 @@
         /* Editorial Hero Banner */
         .hero-section {
             padding: 32px 0 24px;
+            position: relative;
+            z-index: 2;
         }
 
         .hero-banner {
@@ -438,6 +439,8 @@
         .journal-section {
             border-top: 1px solid var(--border-color);
             border-bottom: 1px solid var(--border-color);
+            position: relative;
+            z-index: 1;
         }
 
         .stages-grid {
@@ -684,7 +687,7 @@
             .catalog-grid { grid-template-columns: repeat(2, 1fr); }
             .hero-banner, .stages-grid, .artist-grid, .configurator-box { grid-template-columns: 1fr; }
             .nav-links { display: none; }
-            .stage-preview { position: static; }
+            .stage-preview { position: relative; top: auto; }
         }
 
         @media (max-width: 600px) {
@@ -1249,7 +1252,7 @@ function sendToTelegram() {
     });
 
     const text = encodeURIComponent(`Здравствуйте, Александра! Интересует заказ: ${type}, ориентировочный размер ${size}. Подскажите, пожалуйста, по срокам и стоимости.`);
-    window.open('https://t.me/aakkkkkks' + text, '_blank');
+    window.open('https://t.me' + text, '_blank');
 }
 
 function sendToVK() {
