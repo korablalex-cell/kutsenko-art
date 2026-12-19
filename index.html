@@ -1252,7 +1252,8 @@ function sendToTelegram() {
     });
 
     const text = encodeURIComponent(`Здравствуйте, Александра! Интересует заказ: ${type}, ориентировочный размер ${size}. Подскажите, пожалуйста, по срокам и стоимости.`);
-    window.location.href = 'https://t.me' + text;
+    const tgUser = 'aakkkkkks';
+window.location.href = 'https://t.me/' + tgUser + '?text=' + text;
 
 }
 
